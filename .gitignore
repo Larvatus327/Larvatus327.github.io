@@ -1,0 +1,9 @@
+# Playwright MCP artifacts
+.playwright-mcp/
+
+# Windows download metadata
+*:Zone.Identifier
+
+# Local design references
+videoframe_733.png
+web layout.jpg
